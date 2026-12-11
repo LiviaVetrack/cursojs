@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando</title>
+</head>
+<body>
+    <h1>Exercício</h1>
+    <p>Aperte f12 para o resultado aparecer no console</p>
+
+    <script>
+        // Exercício 14
+        // 1. Peça o nome do produto.
+        // 2. Peça o preço (converta para número).
+        // 3. Peça a quantidade (converta para número).
+        // 4. Calcule o total (preço x quantidade).
+        // 5. Se o total passar de R$ 100, aplique 10% de desconto (use ternário).
+        // 6. Mostre um resumo com os valores em reais.
+
+        let nome = window.prompt("Digite o nome do produto: ")
+        let preco = Number(window.prompt("Digite o preço do produto: "))
+        let quant = Number(window.prompt("Digite a quantidade de produtos: "))
+        let total = preco * quant
+        let final = total > 100 ? total * 0.9 : total
+        let totalFormatado = total.toLocaleString('pt-br', {style: 'currency', currency: 'BRL'})
+        let finalFormatado = final.toLocaleString('pt-br', {style: 'currency', currency: 'BRL'})
+        console.log(`Produto: ${nome}`)
+        console.log(`Total: ${totalFormatado}`)
+        console.log(`Total com desconto: ${finalFormatado}`)
+    </script>
+</body>
+</html>
